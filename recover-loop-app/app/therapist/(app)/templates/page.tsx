@@ -12,7 +12,7 @@ export default function Templates() {
   return (
     <>
       <PageHeader title="Note templates" intro="Pick the kind of massage for a session and the AI draft uses that technique list." />
-      <SpecNote ids="TR8" release="v1">Templates from the 2027 launch, each reviewed by our clinical advisor.</SpecNote>
+      <SpecNote ids="TR8" release="v1">Templates, each reviewed by our clinical advisor.</SpecNote>
 
       <ul className="grid gap-4 sm:grid-cols-2">
         {templates.map((t) => (

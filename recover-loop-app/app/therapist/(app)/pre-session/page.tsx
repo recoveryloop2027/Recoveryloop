@@ -12,7 +12,7 @@ export default function PreSession() {
 
       <div className="mb-6 flex items-start gap-2 rounded-xl bg-ink p-3 text-[15px] text-white">
         <Eye size={18} className="mt-0.5 shrink-0" aria-hidden />
-        Shared with you (Priya Shah) by Sam Patel. Summaries and check-ins. Access ends 14 Apr 2028.
+        Shared with you (Priya Shah) by Sam Patel. Summaries and check-ins. Access ends 14 Apr 2027.
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">

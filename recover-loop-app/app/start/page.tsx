@@ -19,7 +19,7 @@ export default function SelfStart() {
     <PublicFrame>
       <h1 className="mt-2 text-[28px] leading-tight font-semibold">Start your Recovery Passport</h1>
       <p className="mt-2 mb-5 text-ink-soft">No therapist needed yet. Takes about 5 minutes, and it&apos;s free.</p>
-      <SpecNote ids="PP6" release="v1">Self-start passports from the 2027 launch.</SpecNote>
+      <SpecNote ids="PP6" release="v1">Self-start passports.</SpecNote>
 
       {done ? (
         <div className="rounded-2xl border border-line bg-paper p-6 text-center">

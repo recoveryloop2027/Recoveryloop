@@ -180,7 +180,7 @@ export default function BodyReport() {
         intro={`What your sessions and check-ins say about your body, ${passportOwner.firstName}. Updated after every session.`}
         action={<PaidTag side="client" />}
       />
-      <SpecNote ids="LE6" release="Later">Premium, from 2029.</SpecNote>
+      <SpecNote ids="LE6" release="Later">Premium feature.</SpecNote>
       <DemoPlanSwitch side="client" />
       <PlanGate
         side="client"

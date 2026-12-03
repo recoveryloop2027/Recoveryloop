@@ -7,7 +7,7 @@ export default function Insights() {
   return (
     <>
       <PageHeader title="Anonymised outcome insights" intro="Opt-in figures on self-reported comfort and check-in engagement, for public reports, professional bodies and research partners." />
-      <SpecNote ids="IM7" release="Later">First public report only once there are 500+ check-in series; 2029 at the earliest.</SpecNote>
+      <SpecNote ids="IM7" release="Later">First public report only once there are 500+ check-in series.</SpecNote>
 
       <Panel className="mb-6 grid grid-cols-2 gap-6 sm:grid-cols-3">
         <Stat value={String(total)} label="People who opted in to research use" />

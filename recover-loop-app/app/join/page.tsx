@@ -5,13 +5,13 @@ import { ButtonLink, Panel } from "@/components/ui";
 import { brand, mailto } from "@/config/brand";
 
 export const metadata: Metadata = {
-  title: "Join the pilot",
-  description: "Register your interest in the Recovery Loop pilot for sports and massage therapists in Birmingham.",
+  title: "Register your interest",
+  description: "Register your interest in Recovery Loop for sports and massage therapists in Birmingham.",
 };
 
 const therapistEmail = mailto(
-  "Join the Recovery Loop pilot",
-  "Hi,\n\nI'd like to join the Recovery Loop pilot.\n\nMy name:\nBusiness name:\nTown or city:\nWhat I specialise in:\n",
+  "Join Recovery Loop",
+  "Hi,\n\nI'd like to join Recovery Loop.\n\nMy name:\nBusiness name:\nTown or city:\nWhat I specialise in:\n",
 );
 const clientEmail = mailto(
   "Tell me when Recovery Loop opens",
@@ -24,7 +24,7 @@ export default function Join() {
       <p className="mt-4 inline-flex items-center rounded-full bg-tape-wash px-3 py-1 text-sm font-semibold text-tape-deep">
         Coming soon
       </p>
-      <h1 className="mt-3 text-[30px] leading-tight font-semibold sm:text-[38px]">Join the Birmingham pilot</h1>
+      <h1 className="mt-3 text-[30px] leading-tight font-semibold sm:text-[38px]">Join Recovery Loop in Birmingham</h1>
       <p className="mt-3 text-[17px] text-ink-soft">
         Accounts aren&apos;t open yet. We&apos;re inviting a small first group of sports and massage therapists, and
         we&apos;ll set each one up personally.

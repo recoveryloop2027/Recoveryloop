@@ -17,7 +17,7 @@ export default function FindTherapist() {
     <>
       <PageHeader title="Find a therapist" intro="Moved city or need a different skill? Send your passport to a verified therapist, so you don't start from scratch." />
       <SpecNote ids="PE3, PE4" release="v2">
-        Directory in 2028; suggestions from 2029. No paid ranking, no star ratings, no booking fees.
+        A directory first, then suggestions. No paid ranking, no star ratings, no booking fees.
       </SpecNote>
 
       {sentTo && (

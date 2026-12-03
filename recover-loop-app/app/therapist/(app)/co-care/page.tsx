@@ -11,7 +11,7 @@ export default function CoCare() {
   return (
     <>
       <PageHeader title="Co-care notes" intro="Notes added by physios, trainers and other professionals your clients share their passport with." />
-      <SpecNote ids="IM5" release="v1">From the 2027 launch. You only see a note if the client allows it.</SpecNote>
+      <SpecNote ids="IM5" release="v1">You only see a note if the client allows it.</SpecNote>
 
       <div className="mb-6 flex items-start gap-2 rounded-xl bg-tape-wash p-3 text-[15px] text-tape-deep">
         <Bell size={18} className="mt-0.5 shrink-0" aria-hidden />

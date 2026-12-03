@@ -15,7 +15,7 @@ export default function Metrics() {
   return (
     <>
       <PageHeader
-        title="Pilot metrics"
+        title="Key metrics"
         intro="Week 4 of 6, all therapists. No session content is used in these numbers."
         action={
           <Button variant="secondary">

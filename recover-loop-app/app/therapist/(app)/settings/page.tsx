@@ -10,7 +10,7 @@ import { therapistPlanFeatures } from "@/lib/plans";
 const plans = [
   { id: "Free", price: "£0", per: "forever", note: "Up to 15 active clients and 10 AI drafts a month. Passports, check-ins and rebooking included." },
   { id: "Premium", price: "£24", per: "a month", note: "Unlimited clients and drafts, plus client behaviour and feedback reports." },
-  { id: "Founding Member", price: "£180", per: "for 12 months", note: "Premium for the first 25 pilot therapists. One payment covers 12 months." },
+  { id: "Founding Member", price: "£180", per: "for 12 months", note: "Premium for the first 25 therapists. One payment covers 12 months." },
 ];
 
 export default function Settings() {

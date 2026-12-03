@@ -68,7 +68,7 @@ const nav: Record<Role, NavItem[]> = {
     { href: "/admin", label: "Overview", Icon: LayoutGrid },
     { href: "/admin/verification", label: "Verification", Icon: BadgeCheck },
     { href: "/admin/data-requests", label: "Data requests", Icon: ShieldCheck },
-    { href: "/admin/metrics", label: "Pilot metrics", Icon: BarChart3 },
+    { href: "/admin/metrics", label: "Key metrics", Icon: BarChart3 },
     { href: "/admin/growth", label: "Revenue and funnel", Icon: TrendingUp, tab: false },
     { href: "/admin/ai", label: "AI safety", Icon: Bot, tab: false },
     { href: "/admin/schema", label: "Data schema", Icon: Braces, tab: false },
@@ -113,7 +113,7 @@ export function DemoBar() {
         Sample data<span className="hidden sm:inline">. Nothing you enter is saved</span>.
       </span>
       <Link href="/join" className="inline-flex min-h-10 items-center font-semibold text-white underline underline-offset-2">
-        Join the pilot
+        Register interest
       </Link>
     </div>
   );

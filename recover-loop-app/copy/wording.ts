@@ -3,7 +3,7 @@
   and GDPR adviser can review it in one place.
   Rules: wellness language only. Say "comfort", "tension", "recovery", "how it feels".
   Never say "pain score", "diagnosis", "treatment plan", "condition" or "patient".
-  Items marked PLACEHOLDER must be replaced with approved wording before the pilot.
+  Items marked PLACEHOLDER must be replaced with approved wording before launch.
 */
 
 export const consents = [

@@ -20,7 +20,7 @@ export default function Evidence() {
           </Button>
         }
       />
-      <SpecNote ids="IM3, IM4" release="v1">A simple monthly summary from the 2027 launch; the full quarterly report in 2028.</SpecNote>
+      <SpecNote ids="IM3, IM4" release="v1">A simple monthly summary first; the full quarterly report later.</SpecNote>
 
       <Panel className="mb-6 grid grid-cols-2 gap-6 lg:grid-cols-4">
         <Stat value={String(e.activePassports)} label="Active client passports" />

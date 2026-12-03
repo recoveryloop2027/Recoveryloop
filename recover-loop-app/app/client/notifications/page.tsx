@@ -18,7 +18,7 @@ export default function Notifications() {
   return (
     <>
       <PageHeader title="How we reach you" intro="Choose how your follow-ups arrive. You can change this or pause them at any time." />
-      <SpecNote ids="TK4, PE2" release="v1">Text messages from the 2027 launch; WhatsApp later. The pilot uses email.</SpecNote>
+      <SpecNote ids="TK4, PE2" release="v1">Email first, then text messages; WhatsApp later.</SpecNote>
 
       <div className="grid gap-6 lg:grid-cols-2">
         <Panel>

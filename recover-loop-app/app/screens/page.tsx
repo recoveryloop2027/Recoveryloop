@@ -49,14 +49,14 @@ const groups = [
       ["Overview and system health", "/admin"],
       ["Therapist verification", "/admin/verification"],
       ["Data requests and audit trail", "/admin/data-requests"],
-      ["Pilot metrics", "/admin/metrics"],
+      ["Key metrics", "/admin/metrics"],
       ["AI safety: redaction and test set", "/admin/ai"],
       ["Data schema and change log", "/admin/schema"],
       ["Security and access", "/admin/security"],
     ],
   },
   {
-    title: "2027 launch previews",
+    title: "Next release previews",
     items: [
       ["Self-start passport", "/start"],
       ["Client: how we reach you (text, WhatsApp)", "/client/notifications"],
@@ -75,7 +75,7 @@ const groups = [
     ],
   },
   {
-    title: "2028 previews",
+    title: "Planned release previews",
     items: [
       ["Client: find a therapist", "/client/find"],
       ["Client: videos from your therapist", "/client/learn"],
@@ -89,7 +89,7 @@ const groups = [
     ],
   },
   {
-    title: "2029 and later previews",
+    title: "Future previews",
     items: [
       ["Client: Premium", "/client/plus"],
       ["Client: log how you feel and activity sync", "/client/log"],

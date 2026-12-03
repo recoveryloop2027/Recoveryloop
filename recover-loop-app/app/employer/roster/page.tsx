@@ -15,7 +15,7 @@ export default function Roster() {
           </Button>
         }
       />
-      <SpecNote ids="EM4" release="v2">Roster tool from 2028. In 2027 days are arranged by the founder.</SpecNote>
+      <SpecNote ids="EM4" release="v2">Roster tool planned. Until then days are arranged by the founder.</SpecNote>
 
       <ul className="flex flex-col gap-4">
         {onsiteDays.map((d) => (

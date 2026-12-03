@@ -12,7 +12,7 @@ Recovery-Consent: <client consent token>
 
 {
   "schema": "rps-1.0",
-  "date": "2029-03-14",
+  "date": "2026-11-14",
   "regions": [{ "region": "CALF", "side": "LEFT", "tension": 2 }],
   "techniques": ["Sports massage"],
   "client_summary": "We worked on your left calf…",
@@ -26,7 +26,7 @@ export default function Developers() {
       <p className="mt-2 mb-5 text-ink-soft">
         Let your practice software add a &ldquo;Send to Recovery Passport&rdquo; or &ldquo;Open Recovery Passport&rdquo; button, and export records in FHIR R4.
       </p>
-      <SpecNote ids="PP9" release="Later">Beta in 2029 with one software partner.</SpecNote>
+      <SpecNote ids="PP9" release="Later">Starts with one software partner.</SpecNote>
 
       <div className="mb-6 grid gap-4 sm:grid-cols-3">
         {[

@@ -5,11 +5,11 @@ export const brand = {
   description:
     "Recovery Loop helps sports and massage therapists keep clients on track between sessions, and gives clients a Recovery Passport they own.",
   siteUrl: "https://recoveryloop.co.uk",
-  // Where "Join the pilot" and "Notify me" emails are sent. Change it here only.
+  // Where "Register interest" and "Notify me" emails are sent. Change it here only.
   contactEmail: "hello@recoveryloop.co.uk",
 };
 
-/** A ready-made email link, e.g. mailto("Join the pilot", "Hi, ..."). */
+/** A ready-made email link, e.g. mailto("Join Recovery Loop", "Hi, ..."). */
 export function mailto(subject: string, body?: string) {
   const q = [`subject=${encodeURIComponent(subject)}`, body && `body=${encodeURIComponent(body)}`].filter(Boolean).join("&");
   return `mailto:${brand.contactEmail}?${q}`;

@@ -29,7 +29,7 @@ export default function LogPage() {
   return (
     <>
       <PageHeader title="Log how you feel" intro="Add your own check-in any time, between your therapist's follow-ups." />
-      <SpecNote ids="TK5, TK6" release="Later">Part of Premium from 2029.</SpecNote>
+      <SpecNote ids="TK5, TK6" release="Later">Part of Premium.</SpecNote>
 
       <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
         <Panel>

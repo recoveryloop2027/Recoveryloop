@@ -23,7 +23,7 @@ export default function WorkerJoin() {
       <p className="mt-2 text-sm font-semibold text-tape">{employer.name} · code {employer.code}</p>
       <h1 className="mt-1 text-[28px] leading-tight font-semibold">Your free Recovery Passport</h1>
       <p className="mt-2 mb-5 text-ink-soft">Part of the {employer.programme.toLowerCase()} at your site.</p>
-      <SpecNote ids="EM1, AS5" release="v1">Worker sign-up and baseline survey from September 2027.</SpecNote>
+      <SpecNote ids="EM1, AS5" release="v1">Worker sign-up and baseline survey.</SpecNote>
 
       {done ? (
         <div className="rounded-2xl border border-line bg-paper p-6 text-center">

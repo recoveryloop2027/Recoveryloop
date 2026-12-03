@@ -1,4 +1,4 @@
-// Sample data for the preview screens of features after the pilot (2027 launch, 2028, 2029+).
+// Sample data for the preview screens of features beyond the core release.
 // All people, companies and figures are invented.
 
 // LE2 Plain-English term explainer (wording to be reviewed by the clinical advisor)
@@ -55,7 +55,7 @@ export const modules: {
     area: "Lower back",
     activity: "Any",
     intensity: "Gentle",
-    signedOff: "16 Feb 2028",
+    signedOff: "16 Feb 2026",
     video: {
       // Public domain: a work of the Philippine Government (TESDA), hosted on Wikimedia Commons.
       kind: "file",
@@ -69,13 +69,13 @@ export const modules: {
       licenceNote: "Work of the Government of the Philippines (Republic Act No. 8293, s. 176). Not an endorsement of Recover Loop.",
     },
   },
-  { id: "m1", title: "Upper calf stretch", mins: 1, area: "Calf", activity: "Running", intensity: "Gentle", signedOff: "2 Feb 2028", video: nhsYouTube("DcnlrEs986s", "Calf Muscle Stretch (gastrocnemius)") },
-  { id: "m8", title: "Lower calf stretch", mins: 1, area: "Calf", activity: "Running", intensity: "Gentle", signedOff: "2 Feb 2028", video: nhsYouTube("Ms7hJlBN3gA", "Calf Muscle Stretch (soleus)") },
-  { id: "m2", title: "Standing hamstring stretch", mins: 1, area: "Hamstring", activity: "Running", intensity: "Gentle", signedOff: "2 Feb 2028", video: nhsYouTube("29jVlG6w4IU", "Standing hamstring stretch") },
-  { id: "m3", title: "Wide shoulder stretch for desk days", mins: 1, area: "Shoulder", activity: "Desk work", intensity: "Gentle", signedOff: "9 Feb 2028", video: nhsYouTube("rnF0Nw5ZbY4", "Wide shoulder stretch") },
-  { id: "m4", title: "Buttock and outer hip stretch", mins: 2, area: "Outer hip", activity: "Cycling", intensity: "Gentle", signedOff: "9 Feb 2028", video: nhsYouTube("JR1rtQ-PF38", "Piriformis stretch", "Royal Free London NHS Foundation Trust") },
-  { id: "m5", title: "Knee rolls for a stiff lower back", mins: 1, area: "Lower back", activity: "Physical job", intensity: "Gentle", signedOff: "16 Feb 2028", video: nhsYouTube("QxsmVexWs_4", "Knee rolls") },
-  { id: "m6", title: "Sole of the foot stretch", mins: 1, area: "Foot and ankle", activity: "On your feet all day", intensity: "Gentle", signedOff: "16 Feb 2028", video: nhsYouTube("ex82U6NvBZM", "Plantar Fascia Wall Stretch", "NHS Ayrshire & Arran") },
+  { id: "m1", title: "Upper calf stretch", mins: 1, area: "Calf", activity: "Running", intensity: "Gentle", signedOff: "2 Feb 2026", video: nhsYouTube("DcnlrEs986s", "Calf Muscle Stretch (gastrocnemius)") },
+  { id: "m8", title: "Lower calf stretch", mins: 1, area: "Calf", activity: "Running", intensity: "Gentle", signedOff: "2 Feb 2026", video: nhsYouTube("Ms7hJlBN3gA", "Calf Muscle Stretch (soleus)") },
+  { id: "m2", title: "Standing hamstring stretch", mins: 1, area: "Hamstring", activity: "Running", intensity: "Gentle", signedOff: "2 Feb 2026", video: nhsYouTube("29jVlG6w4IU", "Standing hamstring stretch") },
+  { id: "m3", title: "Wide shoulder stretch for desk days", mins: 1, area: "Shoulder", activity: "Desk work", intensity: "Gentle", signedOff: "9 Feb 2026", video: nhsYouTube("rnF0Nw5ZbY4", "Wide shoulder stretch") },
+  { id: "m4", title: "Buttock and outer hip stretch", mins: 2, area: "Outer hip", activity: "Cycling", intensity: "Gentle", signedOff: "9 Feb 2026", video: nhsYouTube("JR1rtQ-PF38", "Piriformis stretch", "Royal Free London NHS Foundation Trust") },
+  { id: "m5", title: "Knee rolls for a stiff lower back", mins: 1, area: "Lower back", activity: "Physical job", intensity: "Gentle", signedOff: "16 Feb 2026", video: nhsYouTube("QxsmVexWs_4", "Knee rolls") },
+  { id: "m6", title: "Sole of the foot stretch", mins: 1, area: "Foot and ankle", activity: "On your feet all day", intensity: "Gentle", signedOff: "16 Feb 2026", video: nhsYouTube("ex82U6NvBZM", "Plantar Fascia Wall Stretch", "NHS Ayrshire & Arran") },
 ];
 export const attachedModules = [
   { moduleId: "m8", attachedBy: "Maya Okafor", date: "8 Nov 2026", watched: true, note: "Your calf was tightest low down near the ankle. This one reaches that part." },
@@ -126,7 +126,7 @@ export const coCareNotes = [
 
 // IM4 Evidence report
 export const evidence = {
-  period: "July – September 2027",
+  period: "July – September 2026",
   activePassports: 64,
   responsePct: 58,
   // Comfort up by 2 or more points (the smallest change people notice) at 8 weeks
@@ -149,9 +149,9 @@ export const evidence = {
 
 // IM6 Referral credit
 export const referrals = [
-  { client: "Sam P.", to: "Priya Shah, Leeds", date: "14 Mar 2028", status: "Credited", credit: "1 free month of Premium" },
-  { client: "Grace M.", to: "Callum Wright, Leeds", date: "2 Apr 2028", status: "Waiting for first approved session", credit: "Pending" },
-  { client: "Ben H.", to: "Kwame Asante, Wolverhampton", date: "20 Apr 2028", status: "Credited", credit: "1 free month of Premium" },
+  { client: "Sam P.", to: "Priya Shah, Leeds", date: "14 Mar 2026", status: "Credited", credit: "1 free month of Premium" },
+  { client: "Grace M.", to: "Callum Wright, Leeds", date: "2 Apr 2026", status: "Waiting for first approved session", credit: "Pending" },
+  { client: "Ben H.", to: "Kwame Asante, Wolverhampton", date: "20 Apr 2026", status: "Credited", credit: "1 free month of Premium" },
 ];
 
 // TR9 Studio team
@@ -163,20 +163,20 @@ export const team = [
 
 // TR8 Modality templates
 export const templates = [
-  { id: "sports", name: "Sports massage", techniques: ["Effleurage", "Petrissage", "Trigger point", "Soft tissue release", "Stretching"], reviewed: "4 Jun 2027" },
-  { id: "deep", name: "Deep tissue", techniques: ["Deep stripping", "Cross-fibre friction", "Trigger point", "Sustained pressure"], reviewed: "4 Jun 2027" },
-  { id: "mfr", name: "Myofascial release", techniques: ["Skin rolling", "Sustained hold", "Cross-hand release", "Fascial glide"], reviewed: "11 Jun 2027" },
-  { id: "relax", name: "Relaxation massage", techniques: ["Effleurage", "Gentle petrissage", "Rocking", "Light stretching"], reviewed: "11 Jun 2027" },
-  { id: "chair", name: "Seated (chair) workplace massage", techniques: ["Compression", "Petrissage", "Shoulder and neck release", "Forearm work"], reviewed: "18 Jun 2027" },
+  { id: "sports", name: "Sports massage", techniques: ["Effleurage", "Petrissage", "Trigger point", "Soft tissue release", "Stretching"], reviewed: "4 Jun 2026" },
+  { id: "deep", name: "Deep tissue", techniques: ["Deep stripping", "Cross-fibre friction", "Trigger point", "Sustained pressure"], reviewed: "4 Jun 2026" },
+  { id: "mfr", name: "Myofascial release", techniques: ["Skin rolling", "Sustained hold", "Cross-hand release", "Fascial glide"], reviewed: "11 Jun 2026" },
+  { id: "relax", name: "Relaxation massage", techniques: ["Effleurage", "Gentle petrissage", "Rocking", "Light stretching"], reviewed: "11 Jun 2026" },
+  { id: "chair", name: "Seated (chair) workplace massage", techniques: ["Compression", "Petrissage", "Shoulder and neck release", "Forearm work"], reviewed: "18 Jun 2026" },
 ];
 
 // Employer (EM1–EM4, AS5)
 export const employer = {
   name: "Midlands Build Ltd",
   site: "Digbeth site",
-  code: "MBUILD-27",
-  programme: "12-week Workforce Recovery Pilot",
-  start: "13 Sep 2027",
+  code: "MBUILD-01",
+  programme: "12-week Workforce Recovery Programme",
+  start: "13 Sep 2026",
   week: 6,
   workers: 180,
   joined: 74,
@@ -202,12 +202,12 @@ export const employer = {
   ],
 };
 export const onsiteDays = [
-  { date: "Tue 7 Oct 2027", place: "Digbeth site welfare cabin", therapists: ["Maya Okafor", "Daniel Price"], slots: 24, booked: 22 },
-  { date: "Tue 4 Nov 2027", place: "Digbeth site welfare cabin", therapists: ["Maya Okafor", "Chloe Evans"], slots: 24, booked: 17 },
-  { date: "Tue 2 Dec 2027", place: "Digbeth site welfare cabin", therapists: ["Daniel Price", "Kwame Asante"], slots: 24, booked: 6 },
+  { date: "Tue 7 Oct 2026", place: "Digbeth site welfare cabin", therapists: ["Maya Okafor", "Daniel Price"], slots: 24, booked: 22 },
+  { date: "Tue 4 Nov 2026", place: "Digbeth site welfare cabin", therapists: ["Maya Okafor", "Chloe Evans"], slots: 24, booked: 17 },
+  { date: "Tue 2 Dec 2026", place: "Digbeth site welfare cabin", therapists: ["Daniel Price", "Kwame Asante"], slots: 24, booked: 6 },
 ];
 export const invoices = [
-  { id: "INV-0031", date: "13 Sep 2027", item: "Workforce Recovery Pilot, 12 weeks", amount: "£3,000", status: "Paid" },
+  { id: "INV-0031", date: "13 Sep 2026", item: "Workforce Recovery Programme, 12 weeks", amount: "£3,000", status: "Paid" },
 ];
 
 // Admin: TR6 schema, TR7 redaction, TR10 quality, FD6 security, IM7 insights, FD7 funnel
@@ -224,9 +224,9 @@ export const schemaFields = [
   { field: "source", type: "therapist | client | import | co-care", example: "therapist" },
 ];
 export const schemaChanges = [
-  { version: "v0.1", date: "Dec 2026", change: "Internal draft for the pilot: 18 areas, tension 0–3, techniques, advice, client summary." },
-  { version: "v0.2", date: "Jun 2027", change: "Added modality template ID and check-in focus. Imports use the same fields." },
-  { version: "v1.0", date: "2028", change: "Published specification with change log. No client data in the published version." },
+  { version: "v0.1", date: "Sep 2026", change: "Internal draft: 18 areas, tension 0–3, techniques, advice, client summary." },
+  { version: "v0.2", date: "Nov 2026", change: "Added modality template ID and check-in focus. Imports use the same fields." },
+  { version: "v1.0", date: "Planned", change: "Published specification with change log. No client data in the published version." },
 ];
 export const redactionSample = {
   before: "Saw Sam Patel (07700 900123) after a 16k on Sunday. Left calf very tight. Told Sam to email maya@edgbastonsm.co.uk if it gets worse.",
@@ -246,11 +246,11 @@ export const securityChecks = [
   { item: "HTTPS everywhere, encryption at rest", status: "Done", when: "Dec 2026" },
   { item: "UK/EU hosting for all data", status: "Done", when: "Dec 2026" },
   { item: "MFA on admin accounts", status: "Done", when: "Dec 2026" },
-  { item: "Role and ownership checks on every route (tested)", status: "Done", when: "Jan 2027" },
-  { item: "DPIA completed", status: "Done", when: "Jan 2027" },
-  { item: "Cyber Essentials certificate", status: "Before real client data", when: "Feb 2027" },
-  { item: "Scoped penetration test, high findings fixed", status: "Before public launch", when: "Jun 2027" },
-  { item: "Cyber Essentials Plus", status: "Planned", when: "2028" },
+  { item: "Role and ownership checks on every route (tested)", status: "Done", when: "Nov 2026" },
+  { item: "DPIA completed", status: "Done", when: "Nov 2026" },
+  { item: "Cyber Essentials certificate", status: "Before real client data", when: "In progress" },
+  { item: "Scoped penetration test, high findings fixed", status: "Before opening to the public", when: "Planned" },
+  { item: "Cyber Essentials Plus", status: "Later", when: "Planned" },
 ];
 export const supportGrants = [
   { who: "Founder (support)", granted: "Maya Okafor", scope: "Client list only, no notes", until: "12 Nov, 18:00", status: "Active" },

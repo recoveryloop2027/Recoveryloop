@@ -20,7 +20,7 @@ export default function ModuleLibrary() {
   return (
     <>
       <PageHeader title="Module library" intro="Short self-massage and mobility videos, all under 7 minutes. You choose what each client gets." />
-      <SpecNote ids="LE3" release="v2">Starter library of 15–20 modules in 2028. AI never picks a module.</SpecNote>
+      <SpecNote ids="LE3" release="v2">Starter library of 15–20 modules. AI never picks a module.</SpecNote>
 
       <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="-mx-4 flex gap-2 no-scrollbar overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">

@@ -1,14 +1,14 @@
-// Every feature in the Product Feature Specification (17 Nov 2026), with the demo
+// Every feature in the Product Feature Specification, with the demo
 // screen(s) that show it. Used by the Feature map page (/features) and the release tags.
 
 export type Release = "MVP" | "v1" | "v2" | "Later";
 export type Priority = "Must" | "Should" | "Could";
 
 export const releaseLabels: Record<Release, { short: string; long: string }> = {
-  MVP: { short: "Pilot", long: "Pilot (Dec 2026 – Mar 2027)" },
-  v1: { short: "2027 launch", long: "Public launch (Jul – Dec 2027)" },
-  v2: { short: "2028", long: "2028 release" },
-  Later: { short: "2029+", long: "2029 and after" },
+  MVP: { short: "Core", long: "Core release" },
+  v1: { short: "Next", long: "Next release" },
+  v2: { short: "Planned", long: "Planned release" },
+  Later: { short: "Future", long: "Future release" },
 };
 
 export type Feature = {
@@ -43,7 +43,7 @@ export const featureGroups: FeatureGroup[] = [
         release: "MVP",
         priority: "Must",
         views: [["Client list CSV (a)", "/therapist/clients/new"], ["Past notes: PDF and photo (b, c)", "/therapist/clients/import-notes"]],
-        note: "(a) pilot; (b) 2028; (c) 2029+",
+        note: "(a) core; (b) planned; (c) future",
       },
       { id: "PP9", name: "Passport Connect API and FHIR export", release: "Later", priority: "Could", views: [["Developers", "/developers"]] },
     ],
@@ -151,7 +151,7 @@ export const featureGroups: FeatureGroup[] = [
       { id: "FD2", name: "Therapist billing", release: "MVP", priority: "Must", views: [["Plan and billing", "/therapist/settings"], ["Revenue and funnel", "/admin/growth"]] },
       { id: "FD3", name: "Data processing agreement and therapist duties", release: "MVP", priority: "Must", views: [["Sign-up, agreement step", "/therapist/onboarding"]] },
       { id: "FD4", name: "Admin console", release: "MVP", priority: "Must", views: [["Overview", "/admin"], ["Data requests", "/admin/data-requests"], ["Security and access", "/admin/security"]] },
-      { id: "FD5", name: "Product metrics and pilot analytics", release: "MVP", priority: "Must", views: [["Pilot metrics", "/admin/metrics"]] },
+      { id: "FD5", name: "Product metrics and analytics", release: "MVP", priority: "Must", views: [["Key metrics", "/admin/metrics"]] },
       { id: "FD6", name: "Security baseline", release: "MVP", priority: "Must", views: [["Security and access", "/admin/security"]] },
       { id: "FD7", name: "Viewer-to-member path and invite tracking", release: "v1", priority: "Should", views: [["Offer on the shared passport", "/share/demo"], ["Funnel", "/admin/growth"]] },
     ],

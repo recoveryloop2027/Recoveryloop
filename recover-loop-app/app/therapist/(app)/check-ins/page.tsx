@@ -23,7 +23,7 @@ export default function CheckInSettings() {
   return (
     <>
       <PageHeader title="Check-in settings" intro="When your clients hear from you between sessions, and the defaults behind your dashboard." />
-      <SpecNote ids="PE2, TK4" release="v1">Cadence settings and text messages from the 2027 launch. The pilot uses day 3 and day 10 by email.</SpecNote>
+      <SpecNote ids="PE2, TK4" release="v1">Cadence settings and text messages. The core release uses day 3 and day 10 by email.</SpecNote>
 
       <div className="grid gap-6 lg:grid-cols-2">
         <Panel>

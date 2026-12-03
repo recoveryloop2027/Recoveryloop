@@ -9,7 +9,7 @@ export default function Enrol() {
   return (
     <>
       <PageHeader title="Invite your workers" intro="Put the poster up in the welfare cabin, or share the code. Joining is voluntary and takes under 3 minutes." />
-      <SpecNote ids="EM1" release="v1">Part of the September 2027 employer pilot kit.</SpecNote>
+      <SpecNote ids="EM1" release="v1">Part of the employer starter kit.</SpecNote>
 
       <div className="grid gap-6 lg:grid-cols-[1fr_1.2fr]">
         <Panel className="flex flex-col items-center text-center">

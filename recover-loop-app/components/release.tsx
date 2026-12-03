@@ -26,7 +26,7 @@ export function SpecNote({ ids, release, children }: { ids: string; release: Rel
     <div className="mb-6 flex flex-wrap items-center gap-2 rounded-xl border border-dashed border-line px-3 py-2 text-sm text-ink-soft">
       <ReleaseTag release={release} />
       <span>
-        Spec {ids}. {children ?? (release === "MVP" ? "Part of the pilot." : `Planned for the ${releaseLabels[release].long.toLowerCase()}. Shown here as a preview.`)}
+        Spec {ids}. {children ?? (release === "MVP" ? "Part of the core release." : `Planned for the ${releaseLabels[release].long.toLowerCase()}. Shown here as a preview.`)}
       </span>
     </div>
   );

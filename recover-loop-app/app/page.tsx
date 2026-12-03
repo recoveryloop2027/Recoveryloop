@@ -52,7 +52,7 @@ export default function Landing() {
             Sign in
           </Link>
           <ButtonLink href="/join" className="min-h-11 px-3.5 text-sm whitespace-nowrap">
-            Join the pilot
+            Register interest
           </ButtonLink>
         </nav>
       </header>
@@ -61,7 +61,7 @@ export default function Landing() {
         <section className="mx-auto grid w-full max-w-6xl items-center gap-8 px-4 pt-4 pb-14 sm:px-5 lg:grid-cols-[1fr_1.05fr] lg:pt-10 lg:pb-16">
           <div className="max-w-xl">
             <p className="mb-4 inline-flex items-center rounded-full bg-tape-wash px-3 py-1 text-sm font-semibold text-tape-deep">
-              Pilot opening soon in Birmingham
+              Opening soon in Birmingham
             </p>
             <h1 className="text-[36px] leading-[1.05] font-semibold sm:text-[56px]">
               Recovery doesn&apos;t stop when the session ends.
@@ -74,7 +74,7 @@ export default function Landing() {
               For clients: a Recovery Passport you own and can share with your physio, coach or trainer.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <ButtonLink href="/join">Join the pilot</ButtonLink>
+              <ButtonLink href="/join">Register your interest</ButtonLink>
               <ButtonLink href="#demo" variant="secondary">
                 Try the demo
               </ButtonLink>
@@ -162,7 +162,7 @@ export default function Landing() {
         <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-5 sm:pt-16">
           <div className="grid gap-6 rounded-2xl bg-ink p-6 text-white sm:p-8 md:grid-cols-[1.2fr_1fr] md:items-center">
             <div>
-              <p className="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-sm font-semibold">Coming in 2027</p>
+              <p className="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-sm font-semibold">Coming soon</p>
               <h2 className="mt-3 text-[26px] leading-tight font-semibold sm:text-[30px]">For employers with physical jobs</h2>
               <p className="mt-3 text-white/80">
                 Recovery days at your workplace for teams in construction, logistics, care and warehousing, with a
@@ -191,7 +191,7 @@ export default function Landing() {
             We&apos;re starting with a small group of sports and massage therapists in Birmingham. Accounts open soon.
           </p>
           <ButtonLink href="/join" className="mt-6">
-            Join the pilot
+            Register your interest
           </ButtonLink>
         </section>
       </main>

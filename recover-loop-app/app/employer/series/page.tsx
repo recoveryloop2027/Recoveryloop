@@ -7,7 +7,7 @@ export default function Series() {
   return (
     <>
       <PageHeader title="Short video series for your workforce" intro="Self-massage and mobility for physical jobs, checked by our clinical advisor. They support the on-site days; they don't replace them." />
-      <SpecNote ids="LE4" release="v2">Occupation series from 2028.</SpecNote>
+      <SpecNote ids="LE4" release="v2">Occupation series.</SpecNote>
 
       <ul className="grid gap-4 sm:grid-cols-2">
         {occupationSeries.map((s) => (

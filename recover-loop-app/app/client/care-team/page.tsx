@@ -13,7 +13,7 @@ export default function CareTeam() {
   return (
     <>
       <PageHeader title="Your care team" intro="Everyone who works with you, in one place. Each note shows who wrote it." />
-      <SpecNote ids="IM5" release="v1">Co-care notes from the 2027 launch.</SpecNote>
+      <SpecNote ids="IM5" release="v1">Co-care notes, shown here as a preview.</SpecNote>
 
       {approvedNew === null && (
         <Panel className="mb-6 border-tape">

@@ -14,7 +14,7 @@ export default function Team() {
   return (
     <>
       <PageHeader title="Edgbaston Sports Massage team" intro="Studio plan: 3 seats included, £15 for each extra seat." />
-      <SpecNote ids="TR9" release="v2">Studio accounts from 2028, £59 a month.</SpecNote>
+      <SpecNote ids="TR9" release="v2">Studio accounts, £59 a month.</SpecNote>
 
       <Panel className="mb-6">
         <SectionTitle

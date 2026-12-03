@@ -26,7 +26,7 @@ export default function AdminOverview() {
       </div>
 
       <Panel className="mb-6 grid grid-cols-2 gap-6 sm:grid-cols-4">
-        <Stat value="7" label="Therapists in the pilot" />
+        <Stat value="7" label="Therapists signed up" />
         <Stat value="118" label="Active clients" />
         <Stat value={String(verificationQueue.length)} label="Waiting for verification" />
         <Stat value={String(dataRequests.filter((d) => d.status !== "Completed").length)} label="Open data requests" />
@@ -66,7 +66,7 @@ export default function AdminOverview() {
             </li>
             <li>
               <Link href="/admin/metrics" className="font-semibold text-tape">
-                Review week 4 pilot metrics
+                Review week 4 metrics
               </Link>
             </li>
           </ul>

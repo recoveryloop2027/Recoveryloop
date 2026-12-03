@@ -18,7 +18,7 @@ export default function EmployerDashboard() {
           </Button>
         }
       />
-      <SpecNote ids="EM3" release="v2">Self-serve dashboard from 2028, updated weekly. In 2027 the same figures come as a report.</SpecNote>
+      <SpecNote ids="EM3" release="v2">Self-serve dashboard, updated weekly. Until then the same figures come as a report.</SpecNote>
 
       <Panel className="mb-6 grid grid-cols-2 gap-6 lg:grid-cols-4">
         <Stat value={`${e.joined}`} label={`Workers joined, of ${e.workers}`} />

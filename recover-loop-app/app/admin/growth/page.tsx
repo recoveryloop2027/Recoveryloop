@@ -16,7 +16,7 @@ export default function Growth() {
           </Button>
         }
       />
-      <SpecNote ids="FD2, FD7" release="v1">In-app billing and the reader-to-member funnel from the 2027 launch. Sample figures.</SpecNote>
+      <SpecNote ids="FD2, FD7" release="v1">In-app billing and the reader-to-member funnel. Sample figures.</SpecNote>
 
       <Panel className="mb-6 grid grid-cols-2 gap-6 lg:grid-cols-4">
         <Stat value={revenue.mrr} label="Monthly recurring revenue" />

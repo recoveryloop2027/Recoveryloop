@@ -15,7 +15,7 @@ export default function PassportPremium() {
   return (
     <>
       <PageHeader title="Free and Premium" intro="Your passport stays free, always. Premium adds reports and help built from your own history." />
-      <SpecNote ids="LE5, TK5, TK6, LE6, LE7" release="Later">Optional from January 2029. Free features never move behind the paywall.</SpecNote>
+      <SpecNote ids="LE5, TK5, TK6, LE6, LE7" release="Later">Optional. Free features never move behind the paywall.</SpecNote>
       <DemoPlanSwitch side="client" />
 
       <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
@@ -56,7 +56,7 @@ export default function PassportPremium() {
                 </ul>
               </div>
               <Button className="mt-4 w-full" disabled>
-                Coming in 2029
+                Coming soon
               </Button>
             </>
           )}

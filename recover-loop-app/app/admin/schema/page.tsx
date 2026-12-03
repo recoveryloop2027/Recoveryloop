@@ -6,7 +6,7 @@ export default function Schema() {
   return (
     <>
       <PageHeader title="Recovery Passport Schema" intro="Our own versioned data model for a soft-tissue session. Notes, imports and exports all use it." />
-      <SpecNote ids="TR6" release="MVP">Internal v0.1 for the pilot; published v1.0 in 2028; FHIR mapping later.</SpecNote>
+      <SpecNote ids="TR6" release="MVP">Internal v0.1 first; a published v1.0 and FHIR mapping later.</SpecNote>
 
       <Panel className="mb-6 overflow-x-auto p-0">
         <table className="w-full min-w-[560px] text-left text-[15px]">

@@ -110,8 +110,8 @@ export default function TherapistDashboard() {
       </p>
 
       <Panel className="mt-8">
-        <h2 className="text-lg font-semibold">Coming in 2027</h2>
-        <p className="mt-1 mb-4 text-sm text-ink-soft">Planned for the public launch. Not part of the pilot. Tap one to preview it.</p>
+        <h2 className="text-lg font-semibold">Coming next</h2>
+        <p className="mt-1 mb-4 text-sm text-ink-soft">Planned for the next release. Tap one to preview it.</p>
         <ul className="grid gap-3 sm:grid-cols-3">
           {[
             ["Evidence report", "A summary you can show clients and employers: check-in response, comfort change and rebooking against your baseline.", "/therapist/evidence"],
@@ -128,7 +128,7 @@ export default function TherapistDashboard() {
           ))}
         </ul>
         <Link href="/therapist/more" className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-tape">
-          See all tools, including 2028 and later
+          See all tools, including later ones
         </Link>
       </Panel>
     </>

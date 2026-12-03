@@ -100,7 +100,7 @@ export default function AskHistory() {
   return (
     <>
       <PageHeader title="Ask about my history" intro="Answers from your own sessions, check-ins and body map." action={<PaidTag side="client" />} />
-      <SpecNote ids="LE7" release="Later">Premium, from 2029. The demo answers a set of common questions.</SpecNote>
+      <SpecNote ids="LE7" release="Later">Premium feature. The demo answers a set of common questions.</SpecNote>
       <DemoPlanSwitch side="client" />
       <PlanGate
         side="client"

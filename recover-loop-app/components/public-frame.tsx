@@ -38,14 +38,14 @@ export function SiteFooter({ note }: { note?: string }) {
           {brand.contactEmail}
         </a>
         <Link href="/join" className="inline-flex min-h-11 items-center font-semibold text-tape">
-          Join the pilot
+          Register interest
         </Link>
         <Link href="/sign-in" className="inline-flex min-h-11 items-center font-semibold text-tape">
           Sign in
         </Link>
       </p>
       <p>
-        &copy; 2026 {brand.name}, Birmingham, UK
+        &copy; {brand.name}, Birmingham, UK
       </p>
     </footer>
   );

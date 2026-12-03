@@ -18,8 +18,8 @@ export function FeatureMap() {
     <PublicFrame width="max-w-4xl">
       <h1 className="mt-2 text-[30px] leading-tight font-semibold sm:text-[34px]">Feature map</h1>
       <p className="mt-2 max-w-2xl text-ink-soft">
-        All {allFeatures.length} features in the Product Feature Specification (17 November 2026), each linked to its demo screen.
-        Features after the pilot are previews with sample data.
+        All {allFeatures.length} features in the Product Feature Specification, each linked to its demo screen.
+        Features beyond the core release are previews with sample data.
       </p>
 
       <div className="mt-6 mb-8 -mx-5 flex gap-2 no-scrollbar overflow-x-auto px-5 sm:mx-0 sm:flex-wrap sm:px-0" role="tablist" aria-label="Filter by release">

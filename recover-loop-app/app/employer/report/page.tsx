@@ -22,7 +22,7 @@ export default function GroupReport() {
           </Button>
         }
       />
-      <SpecNote ids="EM2, AS5" release="v1">In 2027 the founder prepares this from the system data and checks it before sending.</SpecNote>
+      <SpecNote ids="EM2, AS5" release="v1">At first the founder prepares this from the system data and checks it before sending.</SpecNote>
 
       <div className="mb-6 grid max-w-xs grid-cols-2 gap-2" role="tablist" aria-label="Report">
         {([6, 12] as const).map((w) => (
@@ -40,7 +40,7 @@ export default function GroupReport() {
 
       {!ready ? (
         <Panel>
-          <p className="text-ink-soft">The week 12 report will be ready on 6 Dec 2027.</p>
+          <p className="text-ink-soft">The week 12 report will be ready on 6 Dec 2026.</p>
         </Panel>
       ) : (
         <div className="flex flex-col gap-6">

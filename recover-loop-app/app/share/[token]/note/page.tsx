@@ -13,7 +13,7 @@ export default function AddCoCareNote() {
     <PublicFrame>
       <h1 className="mt-2 text-[28px] leading-tight font-semibold">Add a note to Sam&apos;s passport</h1>
       <p className="mt-2 mb-5 text-ink-soft">Free professional account for Dr Lucy Ward (Physio).</p>
-      <SpecNote ids="IM5" release="v1">Co-care notes from the 2027 launch.</SpecNote>
+      <SpecNote ids="IM5" release="v1">Co-care notes, shown here as a preview.</SpecNote>
 
       {sent ? (
         <div className="rounded-2xl border border-line bg-paper p-6 text-center">

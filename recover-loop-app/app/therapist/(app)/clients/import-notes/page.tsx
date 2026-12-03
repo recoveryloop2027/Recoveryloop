@@ -20,7 +20,7 @@ export default function ImportNotes() {
   return (
     <>
       <PageHeader title="Import past notes" intro="Bring old session notes into a client's record, so their history starts from day one." />
-      <SpecNote ids="PP8 (b, c)" release="v2">PDF exports in 2028; photos of paper notes later. Nothing enters the passport until you approve it.</SpecNote>
+      <SpecNote ids="PP8 (b, c)" release="v2">PDF exports first; photos of paper notes later. Nothing enters the passport until you approve it.</SpecNote>
 
       <div className="grid gap-6 lg:grid-cols-2">
         <Panel>
