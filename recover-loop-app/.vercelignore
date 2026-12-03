@@ -1,0 +1,6 @@
+# Never upload local build output or dependencies; Vercel builds its own.
+node_modules
+.next
+.next-preview
+.next-check
+tsconfig.tsbuildinfo

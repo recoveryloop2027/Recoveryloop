@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "recover-loop-app",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [".claude/preview-dev.mjs"],
+      "port": 3010
+    }
+  ]
+}
